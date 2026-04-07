@@ -4,8 +4,7 @@
 // @version      4.2
 // @description  选择本地图片，自动添加随机不可见数据后替换 GitHub Student 认证表单中的照片
 // @match        https://education.github.com/*
-// @match        https://github.com/education/*
-// @match        https://github.com/*
+// @match        https://github.com/settings/education/*
 // @grant        none
 // @run-at       document-idle
 // ==/UserScript==
